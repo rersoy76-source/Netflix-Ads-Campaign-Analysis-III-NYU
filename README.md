@@ -18,7 +18,7 @@ Annual ROAS divides total attributed revenue by total ad spend. The **40% pre-ad
 
 ## Reading the dashboard
 
-Open **Graphs** for four charts and **SUMMARY** for the channel recommendations.
+[Download the Excel workbook](./Netflix-Ads-2025-III.xlsx) and open **Graphs** for four charts and **SUMMARY** for the channel recommendations. The updated strategy and margin scenario begin at row 40.
 
 - **Instagram clicks and impressions.** Monthly totals make the trend easier to see than 365 daily bars. From May to July, impressions fell from 1.83 million to 1.63 million while click-through rate rose from 1.99% to 2.17%.
 - **Annual spend by channel.** Instagram received $114,000 more than TikTok. TikTok generated $309,635 more attributed revenue.
